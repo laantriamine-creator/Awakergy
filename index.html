@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Awakergy — Digital products for an intentional life | LAANTRI MARKETING LLC</title>
+<meta name="description" content="Awakergy is the e-commerce brand of LAANTRI MARKETING LLC, a Wyoming LLC. We design and sell digital download products — printable planners, wall art, and templates — online.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{font-family:'Work Sans',sans-serif;color:#161616;background:#F5F4F2;line-height:1.6;-webkit-font-smoothing:antialiased;}
+  a{color:inherit;}
+  .wrap{max-width:1120px;margin:0 auto;padding-left:clamp(24px,5vw,56px);padding-right:clamp(24px,5vw,56px);}
+  .serif{font-family:'Cormorant Garamond',serif;}
+
+  @keyframes fadeUp{from{opacity:0;transform:translateY(22px);}to{opacity:1;transform:translateY(0);}}
+  @keyframes lineGrow{from{transform:scaleX(0);}to{transform:scaleX(1);}}
+  @keyframes sunRise{0%{opacity:0;transform:translateY(10px) scale(.9);}100%{opacity:1;transform:translateY(0) scale(1);}}
+
+  .topbar{height:5px;background:#161616;transform-origin:left;animation:lineGrow 1s cubic-bezier(.2,.7,.2,1) both;}
+
+  header.site{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;padding-top:24px;padding-bottom:24px;border-bottom:1px solid #E2E1DE;animation:fadeUp .6s ease both;}
+  .brand{display:flex;align-items:center;gap:14px;}
+  .brand-name{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:26px;color:#161616;letter-spacing:.3px;}
+  .brand-sub{font-size:9px;letter-spacing:1.9px;text-transform:uppercase;color:#8A8A86;font-weight:600;}
+  nav.site{display:flex;gap:clamp(18px,3vw,30px);font-size:11.5px;font-weight:600;letter-spacing:.8px;text-transform:uppercase;color:#555;}
+  .navlink{position:relative;text-decoration:none;transition:color .2s ease;}
+  .navlink:hover{color:#0A0A0A;}
+  .navlink::after{content:"";position:absolute;left:0;bottom:-4px;width:100%;height:1px;background:#0A0A0A;transform:scaleX(0);transform-origin:left;transition:transform .28s cubic-bezier(.2,.7,.2,1);}
+  .navlink:hover::after{transform:scaleX(1);}
+
+  .hero{padding-top:clamp(64px,10vw,120px);padding-bottom:clamp(56px,8vw,96px);}
+  .eyebrow{display:flex;align-items:center;gap:14px;margin-bottom:32px;animation:fadeUp .7s ease .1s both;}
+  .eyebrow span.rule{width:38px;height:1px;background:#161616;display:inline-block;}
+  .eyebrow span.label{font-size:11px;font-weight:600;letter-spacing:2.8px;text-transform:uppercase;color:#161616;}
+  h1.hero{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(46px,8.5vw,88px);line-height:.97;color:#0A0A0A;letter-spacing:-.5px;max-width:14ch;margin-bottom:28px;animation:fadeUp .85s ease .2s both;}
+  h1.hero em{font-style:italic;}
+  p.lede{max-width:540px;font-size:clamp(16px,2vw,18px);color:#555;animation:fadeUp .85s ease .32s both;}
+  .etsy-btn{display:inline-flex;align-items:center;gap:11px;margin-top:36px;background:#161616;color:#F5F4F2;font-weight:600;font-size:13px;letter-spacing:.8px;text-transform:uppercase;padding:15px 30px;text-decoration:none;animation:fadeUp .85s ease .42s both;transition:background .25s ease,transform .25s ease;}
+  .etsy-btn:hover{background:#2C2C2C;transform:translateY(-2px);}
+  .etsy-btn .arrow{font-size:16px;line-height:1;}
+
+  section.block{border-top:1px solid #E2E1DE;}
+  .grid{padding-top:clamp(54px,7vw,88px);padding-bottom:clamp(54px,7vw,88px);display:grid;grid-template-columns:minmax(140px,180px) 1fr;gap:clamp(28px,5vw,56px);}
+  .col-label{font-size:11px;font-weight:600;letter-spacing:1.8px;text-transform:uppercase;color:#9A9A96;padding-top:10px;}
+  .about-text{font-family:'Cormorant Garamond',serif;font-size:clamp(24px,3.4vw,32px);line-height:1.4;color:#161616;max-width:760px;}
+  .what-text{font-size:clamp(16px,2vw,18px);color:#444;line-height:1.7;max-width:640px;margin-bottom:40px;}
+  .prod-row{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid #E2E1DE;padding:18px 0;font-family:'Cormorant Garamond',serif;font-size:clamp(20px,2.6vw,24px);color:#161616;transition:padding-left .3s ease;}
+  .prod-row:last-child{border-bottom:1px solid #E2E1DE;}
+  .prod-row:hover{padding-left:10px;}
+  .prod-row .num{font-family:'Work Sans',sans-serif;font-size:11px;font-weight:500;color:#9A9A96;letter-spacing:1px;}
+
+  section.contact{background:#0F0F0F;}
+  .contact .inner{padding-top:clamp(60px,8vw,104px);padding-bottom:clamp(60px,8vw,104px);}
+  .contact .kicker{font-size:11px;font-weight:600;letter-spacing:1.8px;text-transform:uppercase;color:#9A9A96;}
+  .contact h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(34px,5vw,52px);color:#F5F4F2;margin:14px 0 8px;}
+  .contact .note{color:#B5B5B0;max-width:440px;font-size:15px;margin-bottom:44px;}
+  .contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:36px;}
+  .field-label{font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#7A7A76;margin-bottom:8px;}
+  a.email{font-family:'Cormorant Garamond',serif;font-size:clamp(22px,3vw,27px);color:#F5F4F2;text-decoration:none;border-bottom:1px solid #3A3A38;padding-bottom:2px;}
+  address{font-style:normal;font-size:clamp(15px,1.9vw,17px);color:#D6D6D2;line-height:1.7;}
+
+  footer.site{background:#0A0A0A;}
+  footer.site .inner{padding-top:34px;padding-bottom:34px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:18px;}
+  footer.site .fbrand{display:flex;align-items:center;gap:12px;}
+  footer.site .fbrand span{font-family:'Cormorant Garamond',serif;font-size:19px;color:#F5F4F2;}
+  footer.site .legal{font-size:11px;color:#7A7A76;text-align:right;line-height:1.8;}
+
+  [data-reveal]{opacity:0;transform:translateY(22px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1);}
+  [data-reveal].in{opacity:1;transform:none;}
+
+  @media (max-width:680px){
+    .grid{grid-template-columns:1fr;gap:18px;}
+    .col-label{padding-top:0;}
+    footer.site .legal{text-align:left;}
+  }
+</style>
+</head>
+<body>
+
+  <div class="topbar"></div>
+
+  <!-- HEADER -->
+  <header class="site wrap">
+    <div class="brand">
+      <svg viewBox="0 0 48 48" width="38" height="38" aria-hidden="true" style="animation:sunRise 1s ease .15s both;">
+        <line x1="6" y1="36" x2="42" y2="36" stroke="#161616" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M12 36 a12 12 0 0 1 24 0" fill="none" stroke="#161616" stroke-width="2.2"/>
+        <g stroke="#161616" stroke-width="2.2" stroke-linecap="round">
+          <line x1="24" y1="7" x2="24" y2="12"/><line x1="10" y1="15" x2="13.5" y2="18.5"/><line x1="38" y1="15" x2="34.5" y2="18.5"/>
+        </g>
+      </svg>
+      <div style="display:flex;flex-direction:column;line-height:1.15;">
+        <span class="brand-name">Awakergy</span>
+        <span class="brand-sub">by LAANTRI MARKETING LLC</span>
+      </div>
+    </div>
+    <nav class="site">
+      <a href="#about" class="navlink">About</a>
+      <a href="#what" class="navlink">What We Do</a>
+      <a href="#contact" class="navlink">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero wrap">
+    <div class="eyebrow">
+      <span class="rule"></span>
+      <span class="label">Wyoming Limited Liability Company</span>
+    </div>
+    <h1 class="hero">Digital products for an <em>intentional</em> life.</h1>
+    <p class="lede">Awakergy designs and sells thoughtfully crafted digital downloads — printable planners, wall art, and templates — made to bring a quiet sense of order to everyday life.</p>
+    <a href="https://www.etsy.com/shop/Awakergy" target="_blank" rel="noopener" class="etsy-btn">Visit our Etsy shop <span class="arrow">&rarr;</span></a>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="block">
+    <div class="grid wrap" data-reveal>
+      <div class="col-label">01 — About Us</div>
+      <p class="about-text">Awakergy is the digital-products brand of LAANTRI MARKETING LLC, a Wyoming limited liability company — a small independent studio creating original printable and downloadable designs for intentional living.</p>
+    </div>
+  </section>
+
+  <!-- WHAT WE DO -->
+  <section id="what" class="block">
+    <div class="grid wrap" data-reveal>
+      <div class="col-label">02 — What We Do</div>
+      <div>
+        <p class="what-text">Every Awakergy product begins as an original design created in-house. We develop digital files — planners, wall art, and templates — prepare them for instant download, and sell them online through the Etsy marketplace. Customers purchase, download, and print at home; there is no physical inventory or shipping.</p>
+        <div>
+          <div class="prod-row">Printable Planners<span class="num">01</span></div>
+          <div class="prod-row">Wall Art<span class="num">02</span></div>
+          <div class="prod-row">Templates<span class="num">03</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <div class="inner wrap" data-reveal>
+      <span class="kicker">03 — Contact</span>
+      <h2>Get in touch</h2>
+      <p class="note">For business inquiries and account verification, please reach us using the details below.</p>
+      <div class="contact-grid">
+        <div>
+          <div class="field-label">Email</div>
+          <a id="awk-email" class="email" href="#"></a>
+        </div>
+        <div>
+          <div class="field-label">Business Address</div>
+          <address>
+            LAANTRI MARKETING LLC<br>
+            1309 Coffeen Avenue<br>
+            Sheridan, WY 82801<br>
+            United States
+          </address>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site">
+    <div class="inner wrap">
+      <div class="fbrand">
+        <svg viewBox="0 0 48 48" width="26" height="26" aria-hidden="true">
+          <line x1="6" y1="36" x2="42" y2="36" stroke="#F5F4F2" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M12 36 a12 12 0 0 1 24 0" fill="none" stroke="#F5F4F2" stroke-width="2.4"/>
+        </svg>
+        <span>Awakergy</span>
+      </div>
+      <div class="legal">
+        <div>&copy; 2026 LAANTRI MARKETING LLC. All rights reserved.</div>
+        <div>Awakergy is a brand operated by LAANTRI MARKETING LLC.</div>
+      </div>
+    </div>
+  </footer>
+
+<script>
+  (function () {
+    // Assemble email at runtime to keep it out of the static source.
+    var addr = 'contact' + '@' + 'awakergy.com';
+    var mail = document.getElementById('awk-email');
+    if (mail) { mail.textContent = addr; mail.setAttribute('href', 'mailto:' + addr); }
+
+    // Scroll-reveal sections.
+    var els = [].slice.call(document.querySelectorAll('[data-reveal]'));
+    if (!('IntersectionObserver' in window)) {
+      els.forEach(function (el) { el.classList.add('in'); });
+      return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) { entry.target.classList.add('in'); io.unobserve(entry.target); }
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -8% 0px' });
+    els.forEach(function (el) { io.observe(el); });
+  })();
+</script>
+</body>
+</html>
